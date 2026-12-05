@@ -1,0 +1,8 @@
+trade_id,outcome,net_return_pct
+SYN-001,win,1.2
+SYN-002,loss,-0.8
+SYN-003,win,0.6
+SYN-004,open,
+SYN-005,invalid,
+SYN-006,loss,-1.1
+SYN-007,win,0.4
